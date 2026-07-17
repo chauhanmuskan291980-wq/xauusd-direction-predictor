@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scikit-learn
+yfinance
+joblib
+pydantic
+httpx
+pytest
+pytest-cov
+ruff
+mypy
